@@ -1,0 +1,14 @@
+Sistema operativo:
+Es el programa principal de la computadora del servidor (como Linux) que administra las piezas físicas de la máquina y permite que los demás programas puedan ejecutarse correctamente.
+
+Node.js:
+Es el entorno que permite que la computadora entienda y ejecute código escrito en JavaScript fuera de un navegador web, directamente en el servidor.
+
+Aplicación server.js:
+Es el archivo que contiene las instrucciones específicas y las reglas escritas por nosotros para decirle al servidor cómo debe responder cuando un usuario entra a las páginas.
+
+Puerto:
+Es como una puerta de entrada específica en el servidor (por ejemplo, la 3000) asignada para que nuestro programa escuche y atienda las conexiones que llegan desde internet.
+
+Logs:
+Son archivos de texto donde el servidor va anotando todo lo que pasa de forma automática, como visitas de usuarios o fallos del sistema, sirviendo de registro para solucionar problemas.

@@ -1,0 +1,8 @@
+¿Qué ocurre al ejecutar node server.js?
+El programa inicia el servidor y este se queda activo en segundo plano, esperando a que alguien intente ingresar a las páginas configuradas.
+
+¿Qué mensaje aparece en la terminal?
+Aparece el mensaje: "Servidor ejecutándose en puerto 3000".
+
+¿Qué sucede cuando visitas la ruta /estado?
+Abre una página que muestra la confirmación en formato de texto organizada: "Servidor funcionando" y el nombre del servicio "API comunitaria".
